@@ -17,3 +17,4 @@ First-Class Computer Science graduate (University of Reading, 2026), working tow
 | [2D Robot Simulation](https://github.com/Apna21/2D-Robot-Simulation-Project) | JavaFX robot arena with polymorphic robot behaviours and JSON save/load | Java, JavaFX, Gson |
 | [Text Adventure in C](https://github.com/Apna21/C-Game) | Data-driven text adventure that loads its world from CSV files | C |
 | [Code Cartel E-commerce](https://github.com/Apna21/code-cartel-ecommerce) | Team web store (I led the team and designed the UI/homepage), 74/100 | HTML, CSS, JavaScript |
+| [VR Horror World](https://github.com/Apna21/vr-horror-world-unity) | First-person Unity horror world with raycast interactions, a locked door and key, a flashlight and a jumpscare | Unity, C# |
